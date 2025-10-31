@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section class="start_section">
+      <input
+        type="search"
+        class="input input_f"
+        id="locationInputs"
+        placeholder="Search for places"
+      />
+    </section>
+
+    <section class="main_section">
+      <div class="big_card">
+        <div class="left_card">
+          <div class="search-box">
+            <i class="search_icon fa-solid fa-magnifying-glass"></i>
+            <input
+              type="text"
+              class="input_main input_f"
+              id="locationInputm"
+              placeholder="Search for places..."
+            />
+          </div>
+          <img src="" alt="sun" class="weatherIcon" />
+          <div class="left_deatils">
+            <p class="temp">24<span class="degree">°C</span></p>
+            <div class="date-time">
+              <p class="day">Wednesday, 29</p>
+              <p class="time">5:42</p>
+            </div>
+            <hr class="divider" />
+            <div class="cloud left_small_box">
+              <img
+                src="icon_photo/cloud_black.png"
+                class="cloud_icon"
+                alt="cloud"
+              />
+              <p class="cloud_P">mostly cloud</p>
+            </div>
+            <div class="rain left_small_box">
+              <img
+                src="icon_photo/rain_black.png"
+                class="rain_icon"
+                alt="rain"
+              />
+              <p class="rain_p">Rain 30%</p>
+            </div>
+          </div>
+        </div>
+        <div class="right_card">
+          <div class="right_card_week"></div>
+          <div class="right_card_todayHI">
+            <h3 class="today_highlights">Today's Highlights</h3>
+            <div class="grid">
+              <div class="Highlights_box">
+                <div class="uv-card hi_box">
+                  <p class="box_disc">UV index</p>
+                  <div class="uv-gauge">
+                    <div class="uv-bar"></div>
+                    <div class="uv-value">100</div>
+                  </div>
+                  <p class="uv-status">Low</p>
+                </div>
+
+                <div class="wind hi_box">
+                  <p class="box_disc">Wind status</p>
+                  <p class="wind_value value">
+                    27.5<span class="unit">km/h</span>
+                  </p>
+                  <div class="compass">
+                    <img src="icons/compass.png" alt="Compass" id="compass" />
+                    <p class="dir">WSW</p>
+                  </div>
+                </div>
+                <div class="sun hi_box">
+                  <p class="box_disc">Sunrise&Sunset</p>
+                  <div class="arrow_box">
+                    <img
+                      src="icons/up-arrow.png"
+                      alt="up_arrow"
+                      class="arrow_icon"
+                    />
+                    <p class="wind_value up">5<span>km/h</span></p>
+                  </div>
+                  <div class="arrow_box">
+                    <img
+                      src="icons/down-arrow.png"
+                      alt="up_arrow"
+                      class="arrow_icon"
+                    />
+                    <p class="wind_value down">27.5<span>km/h</span></p>
+                  </div>
+                </div>
+                <div class="humidity hi_box">
+                  <p class="box_disc">Humidity</p>
+                  <div class="level-wrapper">
+                    <div class="level-text value hum_level"></div>
+                    <div class="bar-container">
+                      <div class="bar-track"></div>
+                      <div class="ball humidity_ball"></div>
+                    </div>
+                  </div>
+                  <p class="humidity_statu">Normal</p>
+                </div>
+                <div class="visibility hi_box">
+                  <p class="box_disc">Visibility</p>
+                  <p class="visibility_value value">27.5<span>km/h</span></p>
+                  <p class="visibility_disc">27.5<span>km/h</span></p>
+                </div>
+                <div class="air_quality hi_box">
+                  <p class="box_disc">Air quality</p>
+                  <div class="level-wrapper">
+                    <div class="level-text value air_level">50%</div>
+                    <div class="bar-container">
+                      <div class="bar-track"></div>
+                      <div class="ball air_quality_ball"></div>
+                    </div>
+                  </div>
+                  <p class="wind_statu">Normal</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
